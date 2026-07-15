@@ -1,0 +1,238 @@
+{
+    "input_path": "/tmp/algo_ws_taen1luj/9750a4d9_output/htdemucs/bdb4edc1_video_translate_extracted_audio/vocals.wav",
+    "is_video": false,
+    "language": "zh_cn",
+    "speaker_diarization_enabled": false,
+    "text": "一股变革的浪潮正在席卷全国， 阳光正洒向整个世界。 美国有机会以前所未有的方式抓住这个机遇。",
+    "sentences": [
+        {
+            "index": 1,
+            "start": 0.24,
+            "end": 3.36,
+            "text": "一股变革的浪潮正在席卷全国，",
+            "words": [
+                {
+                    "word": "一",
+                    "start": 240,
+                    "end": 400
+                },
+                {
+                    "word": "股",
+                    "start": 400,
+                    "end": 560
+                },
+                {
+                    "word": "变",
+                    "start": 560,
+                    "end": 800
+                },
+                {
+                    "word": "革",
+                    "start": 800,
+                    "end": 880
+                },
+                {
+                    "word": "的",
+                    "start": 880,
+                    "end": 960
+                },
+                {
+                    "word": "浪",
+                    "start": 960,
+                    "end": 1200
+                },
+                {
+                    "word": "潮",
+                    "start": 1200,
+                    "end": 1600
+                },
+                {
+                    "word": "正",
+                    "start": 1600,
+                    "end": 1760
+                },
+                {
+                    "word": "在",
+                    "start": 1760,
+                    "end": 2000
+                },
+                {
+                    "word": "席",
+                    "start": 2000,
+                    "end": 2240
+                },
+                {
+                    "word": "卷",
+                    "start": 2240,
+                    "end": 2400
+                },
+                {
+                    "word": "全",
+                    "start": 2400,
+                    "end": 2720
+                },
+                {
+                    "word": "国，",
+                    "start": 2720,
+                    "end": 3360
+                }
+            ]
+        },
+        {
+            "index": 2,
+            "start": 3.52,
+            "end": 6.0,
+            "text": "阳光正洒向整个世界。",
+            "words": [
+                {
+                    "word": "阳",
+                    "start": 3520,
+                    "end": 3760
+                },
+                {
+                    "word": "光",
+                    "start": 3760,
+                    "end": 4000
+                },
+                {
+                    "word": "正",
+                    "start": 4000,
+                    "end": 4160
+                },
+                {
+                    "word": "洒",
+                    "start": 4160,
+                    "end": 4400
+                },
+                {
+                    "word": "向",
+                    "start": 4400,
+                    "end": 4640
+                },
+                {
+                    "word": "整",
+                    "start": 4800,
+                    "end": 5040
+                },
+                {
+                    "word": "个",
+                    "start": 5040,
+                    "end": 5200
+                },
+                {
+                    "word": "世",
+                    "start": 5200,
+                    "end": 5360
+                },
+                {
+                    "word": "界。",
+                    "start": 5360,
+                    "end": 6000
+                }
+            ]
+        },
+        {
+            "index": 3,
+            "start": 6.4,
+            "end": 10.48,
+            "text": "美国有机会以前所未有的方式抓住这个机遇。",
+            "words": [
+                {
+                    "word": "美",
+                    "start": 6400,
+                    "end": 6560
+                },
+                {
+                    "word": "国",
+                    "start": 6560,
+                    "end": 6720
+                },
+                {
+                    "word": "有",
+                    "start": 6720,
+                    "end": 6880
+                },
+                {
+                    "word": "机",
+                    "start": 6880,
+                    "end": 7040
+                },
+                {
+                    "word": "会",
+                    "start": 7040,
+                    "end": 7280
+                },
+                {
+                    "word": "以",
+                    "start": 7360,
+                    "end": 7440
+                },
+                {
+                    "word": "前",
+                    "start": 7440,
+                    "end": 7760
+                },
+                {
+                    "word": "所",
+                    "start": 7760,
+                    "end": 8000
+                },
+                {
+                    "word": "未",
+                    "start": 8000,
+                    "end": 8240
+                },
+                {
+                    "word": "有",
+                    "start": 8240,
+                    "end": 8400
+                },
+                {
+                    "word": "的",
+                    "start": 8400,
+                    "end": 8480
+                },
+                {
+                    "word": "方",
+                    "start": 8480,
+                    "end": 8640
+                },
+                {
+                    "word": "式",
+                    "start": 8640,
+                    "end": 8880
+                },
+                {
+                    "word": "抓",
+                    "start": 9120,
+                    "end": 9360
+                },
+                {
+                    "word": "住",
+                    "start": 9360,
+                    "end": 9600
+                },
+                {
+                    "word": "这",
+                    "start": 9600,
+                    "end": 9680
+                },
+                {
+                    "word": "个",
+                    "start": 9680,
+                    "end": 9760
+                },
+                {
+                    "word": "机",
+                    "start": 9760,
+                    "end": 10000
+                },
+                {
+                    "word": "遇。",
+                    "start": 10000,
+                    "end": 10480
+                }
+            ]
+        }
+    ]
+}
